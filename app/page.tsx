@@ -80,18 +80,18 @@ function Nav() {
 
 function Hero() {
   return (
-    <section className="pt-20 pb-20 px-6 border-b border-gray-100">
+    <section className="pt-14 pb-14 md:pt-20 md:pb-20 px-5 md:px-6 border-b border-gray-100">
       <div className="max-w-5xl mx-auto">
-        <p className="text-[13px] font-medium text-orange-500 mb-5 tracking-wide uppercase">
+        <p className="text-[12px] md:text-[13px] font-medium text-orange-500 mb-4 md:mb-5 tracking-wide uppercase">
           School bus tracking · India
         </p>
-        <h1 className="text-[48px] md:text-[58px] font-bold text-gray-900 leading-[1.08] tracking-[-0.02em] mb-6 max-w-3xl">
+        <h1 className="text-[34px] sm:text-[44px] md:text-[58px] font-bold text-gray-900 leading-[1.08] tracking-[-0.02em] mb-5 md:mb-6 max-w-3xl">
           Parents shouldn&apos;t have to wonder if their child got on the bus.
         </h1>
-        <p className="text-[17px] text-gray-500 leading-relaxed mb-8 max-w-xl">
+        <p className="text-[15px] md:text-[17px] text-gray-500 leading-relaxed mb-7 md:mb-8 max-w-xl">
           Bus Buddy gives schools a complete transport layer — live GPS, attendance, and alerts — without any new hardware.
         </p>
-        <div className="flex flex-wrap items-center gap-3 mb-12">
+        <div className="flex flex-wrap items-center gap-3 mb-10 md:mb-12">
           <a
             href="https://wa.me/919667271155?text=Hi%2C%20I%27m%20interested%20in%20the%20Bus%20Buddy%20pilot%20for%20our%20school."
             target="_blank"
@@ -155,11 +155,11 @@ function ValueProps() {
   ];
 
   return (
-    <section className="py-20 px-6 border-b border-gray-100">
+    <section className="py-14 md:py-20 px-5 md:px-6 border-b border-gray-100">
       <div className="max-w-5xl mx-auto">
         <div className="grid md:grid-cols-3 gap-px bg-gray-100 border border-gray-100 rounded-xl overflow-hidden">
           {props.map(({ who, headline, body }) => (
-            <div key={who} className="bg-white px-7 py-8">
+            <div key={who} className="bg-white px-5 py-6 md:px-7 md:py-8">
               <p className="text-[11px] font-semibold text-orange-500 uppercase tracking-widest mb-3">{who}</p>
               <h3 className="text-[16px] font-semibold text-gray-900 mb-2 leading-snug">{headline}</h3>
               <p className="text-[13px] text-gray-500 leading-relaxed">{body}</p>
@@ -226,7 +226,7 @@ const featureList = [
 
 function Features() {
   return (
-    <section id="features" className="py-20 px-6 border-b border-gray-100">
+    <section id="features" className="py-14 md:py-20 px-5 md:px-6 border-b border-gray-100">
       <div className="max-w-5xl mx-auto">
         <div className="mb-10">
           <h2 className="text-[32px] font-bold text-gray-900 tracking-tight mb-2">What&apos;s included</h2>
@@ -254,7 +254,7 @@ const steps = [
 
 function HowItWorks() {
   return (
-    <section id="how-it-works" className="py-20 px-6 border-b border-gray-100">
+    <section id="how-it-works" className="py-14 md:py-20 px-5 md:px-6 border-b border-gray-100">
       <div className="max-w-5xl mx-auto">
         <div className="mb-12">
           <h2 className="text-[32px] font-bold text-gray-900 tracking-tight mb-2">How it works</h2>
@@ -299,7 +299,7 @@ const faqs = [
 
 function FAQ() {
   return (
-    <section className="py-20 px-6 border-b border-gray-100">
+    <section className="py-14 md:py-20 px-5 md:px-6 border-b border-gray-100">
       <div className="max-w-5xl mx-auto">
         <div className="mb-10">
           <h2 className="text-[32px] font-bold text-gray-900 tracking-tight mb-2">Common questions</h2>
@@ -320,12 +320,12 @@ function FAQ() {
 
 function PilotCTA() {
   return (
-    <section id="pricing" className="py-20 px-6">
+    <section id="pricing" className="py-14 md:py-20 px-5 md:px-6">
       <div className="max-w-5xl mx-auto">
-        <div className="bg-gray-950 rounded-2xl px-10 py-14 md:px-16 flex flex-col md:flex-row md:items-center md:justify-between gap-10">
+        <div className="bg-gray-950 rounded-2xl px-6 py-10 md:px-16 md:py-14 flex flex-col md:flex-row md:items-center md:justify-between gap-8 md:gap-10">
           <div className="max-w-lg">
             <p className="text-[11px] font-semibold text-orange-400 uppercase tracking-widest mb-4">2 spots left · June 2026</p>
-            <h2 className="text-[36px] font-bold text-white leading-tight tracking-tight mb-4">
+            <h2 className="text-[28px] md:text-[36px] font-bold text-white leading-tight tracking-tight mb-4">
               3 months free.<br />No contract. No hardware.
             </h2>
             <p className="text-[15px] text-gray-400 leading-relaxed mb-6">
